@@ -106,5 +106,245 @@
     "formula": "C174HMnN4O2",
     "sha256": "c6e949785a78ff46e2be022a8fb9cfc300b1130284a36ef54344501d6cccdd63",
     "geometry": "relaxed coordinates used by the corresponding ORR path"
+  },
+  {
+    "path": "structures/Figure8/Co_P_O/POSCAR",
+    "sample": "Co-N4 (with 8O*-covered FeCo particle)",
+    "state": "O",
+    "atoms": 247,
+    "formula": "C174Co33Fe27N4O9",
+    "sha256": "ac3ba36dfb2fc40eb2e8476a6ae12d7f7c99afc6a5c047a787a1009491aafd2b",
+    "energy_eV": -2132.02746462,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Co_P_OH/POSCAR",
+    "sample": "Co-N4 (with 8O*-covered FeCo particle)",
+    "state": "OH",
+    "atoms": 248,
+    "formula": "C174Co33Fe27HN4O9",
+    "sha256": "e359f6f0e651e303c243a2a912959b6692d9c24b6e129663ecd04677a14c4705",
+    "energy_eV": -2137.19800335,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Co_noP_O/POSCAR",
+    "sample": "Co-N4 (no particle)",
+    "state": "O",
+    "atoms": 180,
+    "formula": "C174CoN4O",
+    "sha256": "5501d0855b0a88c7aad3b4879bdd8f18fa0270f5ca61dbc7917a7e12b0195c33",
+    "energy_eV": -1663.67983455,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Co_noP_OH/POSCAR",
+    "sample": "Co-N4 (no particle)",
+    "state": "OH",
+    "atoms": 181,
+    "formula": "C174CoHN4O",
+    "sha256": "a8027def0db5756172e6ca3969e52211d64e4ab91553ce4a6675ecb864bbf319",
+    "energy_eV": -1668.81035646,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Cu_P_O/POSCAR",
+    "sample": "Cu-N4 (with 8O*-covered FeCo particle)",
+    "state": "O",
+    "atoms": 247,
+    "formula": "C174Co32CuFe27N4O9",
+    "sha256": "291e6016b6d6359f11593be2fd3c19f6bbfa58262f894f3b3533797f21a36c6f",
+    "energy_eV": -2126.27473119,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Cu_P_OH/POSCAR",
+    "sample": "Cu-N4 (with 8O*-covered FeCo particle)",
+    "state": "OH",
+    "atoms": 248,
+    "formula": "C174Co32CuFe27HN4O9",
+    "sha256": "c653333ffa53940ead9e45d3421ed816aae556ab05d327b6f33b6095d3c2dc14",
+    "energy_eV": -2132.27705862,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Cu_noP_O/POSCAR",
+    "sample": "Cu-N4 (no particle)",
+    "state": "O",
+    "atoms": 180,
+    "formula": "C174CuN4O",
+    "sha256": "7cb23453479b4ef88940fbb5e729359a5d512fc76e887f10652b3b228eeeb791",
+    "energy_eV": -1657.91893794,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Cu_noP_OH/POSCAR",
+    "sample": "Cu-N4 (no particle)",
+    "state": "OH",
+    "atoms": 181,
+    "formula": "C174CuHN4O",
+    "sha256": "ffe525ac37628a4cd289333c0b7375c057fde09cd9a1fa50b9795acd03955ee2",
+    "energy_eV": -1663.8978415,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Fe_P_O/POSCAR",
+    "sample": "Fe-N4 (with 8O*-covered FeCo particle)",
+    "state": "O",
+    "atoms": 247,
+    "formula": "C174Co32Fe28N4O9",
+    "sha256": "62c16ffe5e85db17ef0119588a1229a2e2593a8d64d43f5e38ab75dffab4dc5e",
+    "energy_eV": -2134.23903827,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Fe_P_OH/POSCAR",
+    "sample": "Fe-N4 (with 8O*-covered FeCo particle)",
+    "state": "OH",
+    "atoms": 248,
+    "formula": "C174Co32Fe28HN4O9",
+    "sha256": "fb3bb1211ca67d484c92be6b7bed4058febdc78d403a68f9e64d8b279b0b4217",
+    "energy_eV": -2138.67944381,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Fe_noP_O/POSCAR",
+    "sample": "Fe-N4 (no particle)",
+    "state": "O",
+    "atoms": 180,
+    "formula": "C174FeN4O",
+    "sha256": "c03bd3b81c9f608b938059cf98c6409c9df784729c2baaf26ffcae5066b3f4a1",
+    "energy_eV": -1665.86604683,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Fe_noP_OH/POSCAR",
+    "sample": "Fe-N4 (no particle)",
+    "state": "OH",
+    "atoms": 181,
+    "formula": "C174FeHN4O",
+    "sha256": "58090d6de2f1d6657dea8b32b33b602a19b9542cc2340b92986557253da3773e",
+    "energy_eV": -1670.28462719,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Mn_P_O/POSCAR",
+    "sample": "Mn-N4 (with 8O*-covered FeCo particle)",
+    "state": "O",
+    "atoms": 247,
+    "formula": "C174Co32Fe27MnN4O9",
+    "sha256": "ff51ec6a44d53e76bdcd5191aa8e3537d3ccd374b1d4576528b080a158f4b506",
+    "energy_eV": -2135.49370038,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Mn_P_OH/POSCAR",
+    "sample": "Mn-N4 (with 8O*-covered FeCo particle)",
+    "state": "OH",
+    "atoms": 248,
+    "formula": "C174Co32Fe27HMnN4O9",
+    "sha256": "f9b164c5ac08573cf00906a48dcaa0380a0d572c30e9ec73cd884a87aa98f5a1",
+    "energy_eV": -2140.14785718,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Mn_noP_O/POSCAR",
+    "sample": "Mn-N4 (no particle)",
+    "state": "O",
+    "atoms": 180,
+    "formula": "C174MnN4O",
+    "sha256": "c6a452c701cf2d36149cc28ee05ca74a2e3dbcc554bc0790aa55dd8c3e28a7a8",
+    "energy_eV": -1667.58789271,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Mn_noP_OH/POSCAR",
+    "sample": "Mn-N4 (no particle)",
+    "state": "OH",
+    "atoms": 181,
+    "formula": "C174HMnN4O",
+    "sha256": "87c0f8f6e75ea3bc09b439e584cf4a5e7c5ac961451fea79f9b81ec2ca61a53c",
+    "energy_eV": -1671.76396918,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Ni_P_O/POSCAR",
+    "sample": "Ni-N4 (with 8O*-covered FeCo particle)",
+    "state": "O",
+    "atoms": 247,
+    "formula": "C174Co32Fe27N4NiO9",
+    "sha256": "5d313bf4f93eda8e27d606dae9986ff08132409e1293f906b1899b37779c9641",
+    "energy_eV": -2129.32057331,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Ni_P_OH/POSCAR",
+    "sample": "Ni-N4 (with 8O*-covered FeCo particle)",
+    "state": "OH",
+    "atoms": 248,
+    "formula": "C174Co32Fe27HN4NiO9",
+    "sha256": "cc4c152b16f30dcd48661d9ae2c1733ae3e47d3911bdb1e12bae6fa7c6d98b2c",
+    "energy_eV": -2135.08780435,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Ni_noP_O/POSCAR",
+    "sample": "Ni-N4 (no particle)",
+    "state": "O",
+    "atoms": 180,
+    "formula": "C174N4NiO",
+    "sha256": "1fd0bcb86c994115f614b501f5c8d0e16346817951639668ca3f9e3ad5b5ad36",
+    "energy_eV": -1660.91325502,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/Ni_noP_OH/POSCAR",
+    "sample": "Ni-N4 (no particle)",
+    "state": "OH",
+    "atoms": 181,
+    "formula": "C174HN4NiO",
+    "sha256": "ba09a8dfd0a10f2d56658bd89f39bca21de008be4fdd8dfeaee5c28a54ad8a66",
+    "energy_eV": -1666.65870888,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/V_P_O/POSCAR",
+    "sample": "V-N4 (with 8O*-covered FeCo particle)",
+    "state": "O",
+    "atoms": 247,
+    "formula": "C174Co32Fe27N4O9V",
+    "sha256": "0ac575b90602484e107f7ea4a44e541b87ca9ee31ef6fe5209fabd4ab349bc6f",
+    "energy_eV": -2138.31311654,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/V_P_OH/POSCAR",
+    "sample": "V-N4 (with 8O*-covered FeCo particle)",
+    "state": "OH",
+    "atoms": 248,
+    "formula": "C174Co32Fe27HN4O9V",
+    "sha256": "498a041092df6fbbfe540408cfa207dad6108c8cecf4962da4e56860cdcb030f",
+    "energy_eV": -2141.55233954,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/V_noP_O/POSCAR",
+    "sample": "V-N4 (no particle)",
+    "state": "O",
+    "atoms": 180,
+    "formula": "C174N4OV",
+    "sha256": "ae80e59f7d1d7b0d5e23cfaf2512931a22cf464c14a6a1729be6f5bb8b5ac481",
+    "energy_eV": -1669.92892156,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
+  },
+  {
+    "path": "structures/Figure8/V_noP_OH/POSCAR",
+    "sample": "V-N4 (no particle)",
+    "state": "OH",
+    "atoms": 181,
+    "formula": "C174HN4OV",
+    "sha256": "dab2dc6eccad7ef854826d7a4fd3dd83caf8136bc339c05a6bb2151eb7ffbb12",
+    "energy_eV": -1673.20403462,
+    "geometry": "relaxed coordinates used for Figure 8 (lowest-energy spin state)"
   }
 ]
